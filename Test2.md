@@ -37,11 +37,10 @@ Tokenization - P2P 금융에서는 채무증서를 거래할 수 있는 Debt for
 ### [SALT](https://www.saltlending.com)
 
 SALT(Secured Automated Lending Technology)는 P2P금융시장에 지금까지 가장 성공적으로 안착한 서비스입니다.
-단위 : SALT
 
-[시가총액](https://coinmarketcap.com/currencies/salt/historical-data) : 1.2천억원
-
-[White Paper](https://membership.saltlending.com/files/abstract.pdf)
+- 단위 : SALT
+- [시가총액](https://coinmarketcap.com/currencies/salt/historical-data) : 1.2천억원
+- [White Paper](https://membership.saltlending.com/files/abstract.pdf)
 
 이 서비스에 대한 초기니즈는 P2P금융에서의 니즈와는 조금 달라 보입니다. 암호화폐를 담보로 한 crypto to fiat exchange 모델을 가지고 있기 때문입니다. 즉, 암호화폐가 오를 것으로 기대한 사람들이 암호화폐를 현금화하긴 싫은 상황에서 그들의 암호화폐를 담보로 현금을 주는 방식입니다.
 
